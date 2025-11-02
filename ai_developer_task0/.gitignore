@@ -1,0 +1,7 @@
+# Environment and Python Files
+.venv/
+__pycache__/
+*.pyc
+# Secrets (CRITICAL: NEVER commit your key to Git!)
+.env
+# Note: The OpenRouter key is loaded via 'export' and is safe, but this is good practice
